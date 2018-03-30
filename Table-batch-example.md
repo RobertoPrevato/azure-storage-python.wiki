@@ -1,4 +1,4 @@
-Example with async context manager:
+## Example with async context manager:
 ```python
 # import:
 from azure.storage.table import (
@@ -15,7 +15,7 @@ from azure.storage.table import (
             batch.insert_entity(email_entity)
 ```
 
-Example without using context manager:
+## Example without using context manager:
 ```python
 # import:
 from azure.storage.table import (
