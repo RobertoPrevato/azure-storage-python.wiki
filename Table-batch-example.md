@@ -1,3 +1,7 @@
+The table batch is one of the parts that required many changes, to work using `asyncio` and `aiohttp`. A new class was added to have an asynchronous context manager for table batch: (TableBatchContext); however it is not necessary to use a context. Below are examples that demonstrate how a batch can be used with asynchronous methods.
+
+For details on table batch, refer to [official documentation](https://docs.microsoft.com/en-us/rest/api/storageservices/performing-entity-group-transactions).
+
 ## Example with async context manager:
 ```python
 # import:
